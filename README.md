@@ -3,9 +3,9 @@ Projet_2024/2025
 ## Membres du groupes
 Bayazid BELKHIR
 <br>
-Hedia WERHENI
-<br>
 Hugo DEVAUX
+<br>
+Hedia WERHENI
 <br>
 Aliou LY
 
@@ -230,6 +230,7 @@ https://github.com/user-attachments/assets/f6af12cb-7911-474c-adf0-7a1f33a06a41
 
 
 https://github.com/user-attachments/assets/32c66e7f-6e20-4e83-ad37-8ae89d0b7e4e
+
 
 
 
