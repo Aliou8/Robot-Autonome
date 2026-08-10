@@ -1,9 +1,0 @@
-../Core/Src/ADXL343.c:17:16:ADXL343_I2C_Read	5
-../Core/Src/ADXL343.c:30:16:ADXL343_I2C_Write	5
-../Core/Src/ADXL343.c:44:9:ADXL343_Init	13
-../Core/Src/ADXL343.c:142:9:ADXL343_SetOffset	2
-../Core/Src/ADXL343.c:155:9:ADXL343_GetOffset	2
-../Core/Src/ADXL343.c:172:9:ADXL343_ClearInterrupt	2
-../Core/Src/ADXL343.c:182:9:ADXL343_ReadAcceleration	3
-../Core/Src/ADXL343.c:209:9:ADXL343_SetTapThreshold	2
-../Core/Src/ADXL343.c:218:9:ADXL343_SetTapDuration	2

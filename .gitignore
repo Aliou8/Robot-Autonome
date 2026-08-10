@@ -1,0 +1,152 @@
+# ============================================================
+# Robot-BAHL - STM32G431CB / FreeRTOS
+# Git ignore
+# ============================================================
+
+
+# ------------------------------------------------------------
+# STM32CubeIDE / Eclipse
+# ------------------------------------------------------------
+
+# Eclipse project metadata
+.settings/
+.project
+.cproject
+.launch
+
+# CubeIDE generated build directory
+Debug/
+Release/
+
+# Keep source Debug directory if it is part of the repository
+# but ignore generated build artifacts inside it.
+Software/Debug/
+
+
+# ------------------------------------------------------------
+# GCC / ARM Embedded build artifacts
+# ------------------------------------------------------------
+
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.lst
+*.srec
+
+# GCC dependency / analysis files
+*.su
+*.cyclo
+*.gcno
+*.gcda
+*.gcov
+
+# Generated make files
+Makefile
+makefile
+objects.mk
+sources.mk
+subdir.mk
+
+
+# ------------------------------------------------------------
+# STM32CubeIDE generated files
+# ------------------------------------------------------------
+
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# STM32CubeMX backup files
+*.ioc.backup
+*.ioc.bak
+
+
+# ------------------------------------------------------------
+# Doxygen generated documentation
+# ------------------------------------------------------------
+
+# Generated HTML documentation
+Software/docs/
+
+# Doxygen temporary files
+Doxyfile.bak
+doxygen.log
+
+
+# ------------------------------------------------------------
+# KiCad
+# ------------------------------------------------------------
+
+# Lock files
+*.lck
+*.lck~
+*.kicad_lck
+
+# Temporary / autosave files
+*.kicad_prl
+*-backups/
+*-bak
+
+# KiCad generated cache
+fp-info-cache
+
+# Freerouting temporary files
+*.dsn
+*.ses
+
+
+# ------------------------------------------------------------
+# OS / Editor files
+# ------------------------------------------------------------
+
+# Linux
+*~
+.directory
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+
+# ------------------------------------------------------------
+# VS Code
+# ------------------------------------------------------------
+
+.vscode/
+
+
+# ------------------------------------------------------------
+# Python / scripts (if added later)
+# ------------------------------------------------------------
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+
+# ------------------------------------------------------------
+# Logs / temporary files
+# ------------------------------------------------------------
+
+*.log
+*.tmp
+*.temp
+
+
+# ------------------------------------------------------------
+# Archives generated during development
+# ------------------------------------------------------------
+
+*.zip
+*.tar
+*.tar.gz
