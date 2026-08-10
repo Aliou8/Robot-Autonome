@@ -32,8 +32,8 @@ of the project you're interested in:
 
 | | |
 |---|---|
-| **[`HARDWARE.md`](HARDWARE.md)** | Electronics: microcontroller, power supply, motor drivers, sensors, wiring diagrams, datasheets, and demo videos. |
-| **[`SOFTWARE.md`](SOFTWARE.md)** | Firmware: architecture, build instructions, coding standard, error handling, concurrency model, and Doxygen setup. |
+| **[`HARDWARE.md`](Hardware/HARDWARE.md)** | Electronics: microcontroller, power supply, motor drivers, sensors, wiring diagrams, datasheets, and demo videos. |
+| **[`SOFTWARE.md`](Software/SOFTWARE.md)** | Firmware: architecture, build instructions, coding standard, error handling, concurrency model, and Doxygen setup. |
 | **[`CHANGELOG.md`](CHANGELOG.md)** | Notable changes to the firmware, by version. |
 
 Full API-level documentation (every driver function, struct and constant) is
